@@ -1,0 +1,11 @@
+# Pastikan ini ADA
+venv/
+.venv/
+
+# Tambahkan atau verifikasi untuk Machine Learning
+# (Ini seringkali berisi file data dan model besar)
+*.pkl
+*.h5
+*.pth
+data/
+datasets/
